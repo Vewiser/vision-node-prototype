@@ -138,3 +138,5 @@ flowchart TD
 
 Vewiser L. Dixon III  
 VISION AMPLIFIED
+
+[Product engineering standard and revision template](ENGINEERING.md) · ENG-001
